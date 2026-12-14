@@ -3,5 +3,5 @@ window.profiles.push({
   pair: "07",
   name: "Chiara Madera",
   role: "FullStack Developer Spring Boot",
-  stack: "Next.js, Java, TypeScript, PostgreSQL, Docker, React, TailwindCSS",
+  stack: "Nextjs, Java, TypeScript, PostgreSQL, Docker, React, TailwindCSS",
 });
